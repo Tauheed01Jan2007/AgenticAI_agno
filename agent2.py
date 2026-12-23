@@ -9,7 +9,7 @@ load_dotenv()
 st.title(":red[AI Agent]")
 
 ques = st.text_input("Enter a Questions: ",)
-api_keys = st.secrets["GEMINI_API_KEY"]
+api_keys = st.secrets["GOOGLE_API_KEY"]
 def ai_agent():
     return Agent(
         model=Gemini(id="gemini-3.5-flash-lite", api_key=api_keys),
