@@ -25,5 +25,5 @@ if button:
         response = agent.run(
             f"{ques}"
         )
-    st.markdown("Questions and Answer")
+    st.markdown("Your Answer: ")
     st.markdown(response.content)
